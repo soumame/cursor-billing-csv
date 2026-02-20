@@ -1,6 +1,6 @@
 {
   "name": "my-opentui-project",
-  "module": "src/index.tsx",
+  "module": "src/index.ts",
   "type": "module",
   "private": true,
   "scripts": {
